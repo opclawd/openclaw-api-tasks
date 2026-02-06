@@ -1,0 +1,16 @@
+{
+  "name": "api-tasks",
+  "version": "1.0.0",
+  "description": "Simple REST API for task management with JSON file storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["api", "tasks", "rest", "express", "json"],
+  "author": "",
+  "license": "MIT"
+}
